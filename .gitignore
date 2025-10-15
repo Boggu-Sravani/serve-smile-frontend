@@ -1,0 +1,14 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
+.env
+
+# Auto-generated background files
+src/assets/background_image_1_files/
+
+# OS files
+.DS_Store
